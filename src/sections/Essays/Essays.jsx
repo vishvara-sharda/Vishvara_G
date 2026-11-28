@@ -1,4 +1,4 @@
-import React, { memo, useEffect } from 'react';
+﻿import React, { memo, useEffect } from 'react';
 import Section from '../../components/Section/Section';
 import Container from '../../components/Container/Container';
 import sadSnowmanImg from '../../components/Pictures/The Sad Snowman - Unlucky Day.png';
@@ -29,7 +29,7 @@ const DEFAULT_ESSAYS = [
   },
   {
     id: 'essay-02',
-    title: 'Is India solving any problems?',
+    title: 'Why my blue bottle is supreme?',
     year: '2026',
     illustrationSvg: (
       <img
@@ -40,7 +40,7 @@ const DEFAULT_ESSAYS = [
         decoding="async"
       />
     ),
-    destination: '#is-india-solving-any-problems'
+    destination: 'https://sharda01.substack.com/p/why-my-blue-bottle-is-supreme'
   }
 ];
 
@@ -54,6 +54,7 @@ const DEFAULT_ESSAYS = [
 export const EssayItem = memo(({
   title,
   year = '2026',
+  tag,
   illustrationSvg,
   destination = '#'
 }) => {
@@ -72,6 +73,7 @@ export const EssayItem = memo(({
       <div className="essay-card-left">
         <span className="essay-card-year">{year}</span>
         <h3 className="essay-card-title">{title}</h3>
+        {tag && <span className="essay-card-tag">{tag}</span>}
       </div>
 
       {/* Right side: Image / illustration */}
@@ -111,6 +113,7 @@ export const Essays = memo(({ essays = DEFAULT_ESSAYS, title = 'Things I wrote' 
               key={essay.id || essay.title}
               title={essay.title}
               year={essay.year}
+              tag={essay.tag}
               illustrationSvg={essay.illustrationSvg}
               destination={essay.destination}
             />

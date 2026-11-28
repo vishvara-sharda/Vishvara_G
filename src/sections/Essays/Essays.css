@@ -1,4 +1,4 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    Essays Section — 2-Column Editorial Grid (Projects Visual DNA)
    - Layout: Year at Top, Image in the Middle, Title shifted to Bottom
    - Subtext removed for a clean, spacious, minimalist presentation
@@ -132,6 +132,24 @@
   letter-spacing: -0.01em;
   color: var(--color-text-primary);
   margin: 0;
+}
+
+.essay-card-tag {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  margin-top: var(--space-3);
+  padding: 4px 10px;
+  border-radius: 9999px;
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-family: var(--font-family-primary);
+  font-size: var(--type-label-size);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: var(--type-label-letter-spacing);
+  color: rgba(255, 255, 255, 0.7);
+  text-transform: uppercase;
 }
 
 /* ==========================================================================
