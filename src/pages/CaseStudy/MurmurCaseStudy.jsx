@@ -1,4 +1,4 @@
-import React, { useState, useEffect, memo, useCallback } from 'react';
+﻿import React, { useState, useEffect, memo, useCallback } from 'react';
 import Container from '../../components/Container/Container';
 import CachedImage from '../../components/CachedImage/CachedImage';
 import murmurCover from '../../components/Pictures/Projects/Murmur/Cover page.png';
@@ -1090,7 +1090,6 @@ export const MurmurCaseStudy = memo(({ onNavigateBack }) => {
 
             {/* What we designed — side-by-side videos */}
             <div className="murmur-designed-section">
-              <h4 className="murmur-designed-heading">what we designed</h4>
               <div className="murmur-videos-grid" role="group" aria-label="Murmur design showcase videos">
                 <div className="murmur-video-card">
                   <video
@@ -1100,7 +1099,6 @@ export const MurmurCaseStudy = memo(({ onNavigateBack }) => {
                     loop
                     muted
                     playsInline
-                    controls
                     preload="metadata"
                     aria-label="Murmur design preview - Mother experience"
                   />
@@ -1113,7 +1111,6 @@ export const MurmurCaseStudy = memo(({ onNavigateBack }) => {
                     loop
                     muted
                     playsInline
-                    controls
                     preload="metadata"
                     aria-label="Murmur design preview - Partner experience"
                   />
